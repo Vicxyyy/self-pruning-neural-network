@@ -1,0 +1,25 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Dataset downloads
+data/
+
+# Training artifacts
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Keep the example histogram, but ignore other generated output files by default
+outputs/*
+!outputs/best_model_gate_histogram.png
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
